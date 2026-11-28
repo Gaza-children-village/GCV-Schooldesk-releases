@@ -3,7 +3,7 @@
 ## The first time: online
 
 1. Make sure the laptop is connected to the internet.
-2. Enter the username and password from IT, then **Sign in**.
+2. Enter the username and password you were given, then **Sign in**.
 3. With a temporary password you go straight to **Change password**: enter a new password and save it. The app cannot be used before that.
 
 ## Offline

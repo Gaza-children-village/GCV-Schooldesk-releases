@@ -69,7 +69,7 @@ Write-Host "SHA-1       : $($certificate.Thumbprint)"
 Write-Host "SHA-256     : $actualSha256"
 
 if ($certificate.Thumbprint -ne $ExpectedThumbprint -or $actualSha256 -ne $ExpectedSha256) {
-    Stop-WithError 'This is not the GCV root certificate (the fingerprints do not match). Do not install it; tell the IT department.'
+    Stop-WithError 'This is not the GCV root certificate (the fingerprints do not match). Do not install it; contact the administration.'
 }
 
 # 3. Trust it, once.

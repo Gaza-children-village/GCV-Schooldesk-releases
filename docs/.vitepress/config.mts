@@ -8,7 +8,7 @@ const latest = `${repo}/releases/latest`
 export default defineConfig({
   base: '/GCV-Schooldesk-releases/',
   cleanUrls: true,
-  // Files under docs/public/it are served as they are (the IT script and the root certificate).
+  // Files under docs/public/it are served as they are (the root certificate script and the certificate).
   ignoreDeadLinks: [/^\/it\//],
   lastUpdated: true,
   head: [['link', { rel: 'icon', type: 'image/png', href: '/GCV-Schooldesk-releases/brand/GCV-BLUE.png' }]],
@@ -57,7 +57,7 @@ export default defineConfig({
         returnToTopLabel: 'العودة للأعلى',
         langMenuLabel: 'اللغة',
         notFound: { title: 'الصفحة غير موجودة', quote: 'لم نجد هذه الصفحة.', linkText: 'العودة إلى الرئيسية' },
-        footer: { message: 'قرية أطفال غزة — قسم تكنولوجيا المعلومات' },
+        footer: { message: 'قرية أطفال غزة' },
       },
     },
     en: {
@@ -90,7 +90,7 @@ export default defineConfig({
             ] },
           ],
         },
-        footer: { message: 'Gaza Children Village — IT department' },
+        footer: { message: 'Gaza Children Village' },
       },
     },
   },
