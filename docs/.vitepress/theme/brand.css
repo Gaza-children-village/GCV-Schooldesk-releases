@@ -178,3 +178,16 @@ kbd {
 [dir="rtl"] .VPFeature .details {
   line-height: 1.9;
 }
+
+/* Home hero: VitePress aligns it left on wide screens; Arabic lines start from the right. Phones keep it centred. */
+@media (min-width: 960px) {
+  [dir="rtl"] .VPHero .main,
+  [dir="rtl"] .VPHero .name,
+  [dir="rtl"] .VPHero .text,
+  [dir="rtl"] .VPHero .tagline {
+    text-align: right;
+  }
+  [dir="rtl"] .VPHero .actions {
+    justify-content: flex-start;
+  }
+}
