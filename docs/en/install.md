@@ -21,12 +21,22 @@ Windows may warn about a file downloaded in a browser. Copying the installer fro
 
 ## 2. For the IT department (once per computer)
 
-IT signs the app with Gaza Children Village's certificate. Install the root certificate once, so the publisher shows as **Gaza Children Village** and updates are accepted only from the same publisher. In PowerShell as administrator, with `gcv-root.crt` from IT:
+IT signs the app with Gaza Children Village's certificate. Install the root certificate once, so the publisher shows as **Gaza Children Village**.
+
+1. Download [setup-gcv-root.ps1](/it/setup-gcv-root.ps1){download="setup-gcv-root.ps1"} (and [gcv-root.crt](/it/gcv-root.crt){download="gcv-root.crt"} into the same folder, for computers without internet).
+2. Open **PowerShell as administrator** in that folder and run:
 
 ```powershell
-(Get-PfxCertificate .\gcv-root.crt).Thumbprint   # must match the thumbprint IT keeps on record
-Import-Certificate -FilePath .\gcv-root.crt -CertStoreLocation Cert:\LocalMachine\Root
+powershell -ExecutionPolicy Bypass -File .\setup-gcv-root.ps1
 ```
+
+3. The script checks that the certificate is exactly Gaza Children Village's, installs it and prints **Done** in green. If it prints **FAILED**, nothing changed on the computer: contact IT.
+
+::: details The certificate's fingerprints (to check by hand)
+- **SHA-1:** `73A58EA9159E400E9782F89A8939C076F1E941DD`
+- **SHA-256:** `AE7F0836101F1D0B4432CAB1A548558BCCB8D18788A7D2860BD93E75BF4A5C44`
+- **Subject:** Gaza Children Village Code Signing Root, valid 2026-11-26 to 2036-11-23
+:::
 
 ## 3. Install
 

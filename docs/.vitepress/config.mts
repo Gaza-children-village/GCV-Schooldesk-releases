@@ -8,6 +8,8 @@ const latest = `${repo}/releases/latest`
 export default defineConfig({
   base: '/GCV-Schooldesk-releases/',
   cleanUrls: true,
+  // Files under docs/public/it are served as they are (the IT script and the root certificate).
+  ignoreDeadLinks: [/^\/it\//],
   lastUpdated: true,
   head: [['link', { rel: 'icon', type: 'image/png', href: '/GCV-Schooldesk-releases/brand/GCV-BLUE.png' }]],
   themeConfig: {

@@ -21,14 +21,22 @@
 
 ## الخطوة 2: لقسم تكنولوجيا المعلومات (مرة واحدة لكل جهاز)
 
-يوقّع قسم تكنولوجيا المعلومات التطبيق بشهادة قرية أطفال غزة. ثبّت شهادة الجذر على الجهاز مرة واحدة، فيظهر الناشر باسم **<bdi>Gaza Children Village</bdi>** ولا يقبل التحديث إلا من الناشر نفسه. افتح PowerShell كمسؤول، والملف `gcv-root.crt` من قسم تكنولوجيا المعلومات:
+يوقّع قسم تكنولوجيا المعلومات التطبيق بشهادة قرية أطفال غزة. ثبّت شهادة الجذر على الجهاز مرة واحدة، فيظهر الناشر باسم **<bdi>Gaza Children Village</bdi>**.
+
+1. نزّل [<bdi>setup-gcv-root.ps1</bdi>](/it/setup-gcv-root.ps1){download="setup-gcv-root.ps1"} (ومعه [<bdi>gcv-root.crt</bdi>](/it/gcv-root.crt){download="gcv-root.crt"} للأجهزة دون إنترنت، في المجلد نفسه).
+2. افتح **<bdi>PowerShell</bdi>** كمسؤول، في المجلد الذي نزّلت فيه الملف، وشغّل:
 
 ```powershell
-(Get-PfxCertificate .\gcv-root.crt).Thumbprint
-Import-Certificate -FilePath .\gcv-root.crt -CertStoreLocation Cert:\LocalMachine\Root
+powershell -ExecutionPolicy Bypass -File .\setup-gcv-root.ps1
 ```
 
-يجب أن تطابق البصمة التي يطبعها السطر الأول البصمةَ المحفوظة لدى قسم تكنولوجيا المعلومات. إن اختلفت فلا تثبّت الشهادة.
+3. يتحقق السكربت أن الشهادة هي شهادة قرية أطفال غزة بالضبط، ثم يثبّتها، ويطبع **<bdi>Done</bdi>** بالأخضر. إن طبع **<bdi>FAILED</bdi>** فلا يتغير شيء على الجهاز: تواصل مع قسم تكنولوجيا المعلومات.
+
+::: details بصمات الشهادة (للتحقق اليدوي)
+- **<bdi>SHA-1</bdi>:** `73A58EA9159E400E9782F89A8939C076F1E941DD`
+- **<bdi>SHA-256</bdi>:** `AE7F0836101F1D0B4432CAB1A548558BCCB8D18788A7D2860BD93E75BF4A5C44`
+- **الاسم:** <bdi>Gaza Children Village Code Signing Root</bdi>، صالحة من <bdi>2026-11-26</bdi> حتى <bdi>2036-11-23</bdi>
+:::
 
 ## الخطوة 3: التثبيت
 
