@@ -1,0 +1,66 @@
+/*
+ * GCV brand for the public page: the same colours and fonts as the app (desktop resources/css/theme.css).
+ * Change them here only. Teal is the main colour, gold the accent; gold is never used for text on white.
+ */
+:root {
+  --gcv-teal: #254151;
+  --gcv-gold: #eec219;
+  --gcv-white: #eaeae8;
+  --gcv-gray: #616153;
+  --gcv-red: #d55342;
+  --gcv-green: #518245;
+
+  --vp-c-brand-1: var(--gcv-teal);
+  --vp-c-brand-2: color-mix(in oklab, var(--gcv-teal) 85%, white);
+  --vp-c-brand-3: var(--gcv-teal);
+  --vp-c-brand-soft: color-mix(in oklab, var(--gcv-teal) 12%, transparent);
+
+  --vp-c-tip-1: var(--gcv-green);
+  --vp-c-tip-soft: color-mix(in oklab, var(--gcv-green) 12%, transparent);
+  --vp-c-warning-1: color-mix(in oklab, var(--gcv-gold) 45%, black);
+  --vp-c-warning-soft: color-mix(in oklab, var(--gcv-gold) 18%, transparent);
+  --vp-c-danger-1: var(--gcv-red);
+  --vp-c-danger-soft: color-mix(in oklab, var(--gcv-red) 12%, transparent);
+
+  --vp-button-brand-bg: var(--gcv-teal);
+  --vp-button-brand-hover-bg: color-mix(in oklab, var(--gcv-teal) 85%, black);
+  --vp-button-brand-active-bg: color-mix(in oklab, var(--gcv-teal) 75%, black);
+  --vp-button-alt-bg: var(--gcv-gold);
+  --vp-button-alt-text: var(--gcv-teal);
+  --vp-button-alt-hover-bg: color-mix(in oklab, var(--gcv-gold) 85%, black);
+  --vp-button-alt-hover-text: var(--gcv-teal);
+
+  --vp-home-hero-name-color: var(--gcv-teal);
+
+  --vp-font-family-base: "Montserrat", "IBM Plex Sans Arabic", system-ui, sans-serif;
+}
+
+.dark {
+  --vp-c-brand-1: color-mix(in oklab, var(--gcv-teal) 35%, white);
+  --vp-c-brand-2: color-mix(in oklab, var(--gcv-teal) 25%, white);
+  --vp-c-brand-3: var(--gcv-teal);
+  --vp-home-hero-name-color: var(--gcv-gold);
+}
+
+/* Arabic pages read in IBM Plex Sans Arabic; Latin words inside them keep Montserrat's shapes via fallback order. */
+:lang(ar) {
+  --vp-font-family-base: "IBM Plex Sans Arabic", "Montserrat", system-ui, sans-serif;
+}
+
+h1, h2, h3, .VPHero .name, .VPHero .text, .VPNavBarTitle .title {
+  font-family: "League Spartan", "IBM Plex Sans Arabic", system-ui, sans-serif;
+}
+:lang(ar) h1, :lang(ar) h2, :lang(ar) h3, :lang(ar) .VPHero .name, :lang(ar) .VPHero .text, :lang(ar) .VPNavBarTitle .title {
+  font-family: "IBM Plex Sans Arabic", "League Spartan", system-ui, sans-serif;
+}
+
+/* Keyboard keys and on-screen button names. */
+kbd {
+  padding: 1px 6px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 4px;
+  font-size: .85em;
+}
+
+/* Space between the emblem and the title, on either side in Arabic and English. */
+.VPNavBarTitle .logo { margin-inline-end: 8px; margin-right: revert-layer; }
