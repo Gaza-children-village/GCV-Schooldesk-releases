@@ -27,7 +27,7 @@
 دون هذه الشهادة يُثبَّت التطبيق مع تحذير «ناشر غير معروف»، لكن **كل التحديثات بعد ذلك تُرفض**. لا تتخطَّ هذه الخطوة.
 :::
 
-1. نزّل [<bdi>setup-gcv-root.ps1</bdi>](/it/setup-gcv-root.ps1){download="setup-gcv-root.ps1"} (ومعه [<bdi>gcv-root.crt</bdi>](/it/gcv-root.crt){download="gcv-root.crt"} للأجهزة دون إنترنت، في المجلد نفسه).
+1. نزّل [<bdi>setup-gcv-root.ps1</bdi>](https://gaza-children-village.github.io/GCV-Schooldesk-releases/it/setup-gcv-root.ps1){download="setup-gcv-root.ps1"} (ومعه [<bdi>gcv-root.crt</bdi>](https://gaza-children-village.github.io/GCV-Schooldesk-releases/it/gcv-root.crt){download="gcv-root.crt"} للأجهزة دون إنترنت، في المجلد نفسه).
 2. افتح **<bdi>PowerShell</bdi>** كمسؤول، في المجلد الذي نزّلت فيه الملف، وشغّل:
 
 ```powershell

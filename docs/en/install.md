@@ -27,7 +27,7 @@ The app is signed with Gaza Children Village's certificate. Install the root cer
 Without this certificate the app installs with an "Unknown publisher" warning, but **every later update is refused**. Do not skip this step.
 :::
 
-1. Download [setup-gcv-root.ps1](/it/setup-gcv-root.ps1){download="setup-gcv-root.ps1"} (and [gcv-root.crt](/it/gcv-root.crt){download="gcv-root.crt"} into the same folder, for computers without internet).
+1. Download [setup-gcv-root.ps1](https://gaza-children-village.github.io/GCV-Schooldesk-releases/it/setup-gcv-root.ps1){download="setup-gcv-root.ps1"} (and [gcv-root.crt](https://gaza-children-village.github.io/GCV-Schooldesk-releases/it/gcv-root.crt){download="gcv-root.crt"} into the same folder, for computers without internet).
 2. Open **PowerShell as administrator** in that folder and run:
 
 ```powershell
